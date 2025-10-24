@@ -1,3 +1,9 @@
+drbd (9.2.15-2hpc2n1) jammy; urgency=medium
+
+  * Need to have the version higher than the one from the ppa.
+
+ -- Åke Sandgren <ake.sandgren@hpc2n.umu.se>  Fri, 24 Oct 2025 08:03:57 +0200
+
 drbd (9.2.15-1hpc2n1) jammy; urgency=medium
 
   * Fixed bug in grep for nsecs_to_jiffies
